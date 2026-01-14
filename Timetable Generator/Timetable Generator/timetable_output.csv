@@ -1,0 +1,62 @@
+<<<<<<<<<<< TIMETABLE >>>>>>>>>>>>
+
+Section: 2025-A
+----------------------------------------
+Course: MT101 , Teacher: T01 , Room: B28 , Monday 8:00-9:00
+Course: MT101 , Teacher: T01 , Room: B26 , Monday 9:00-10:00
+Course: SS102 , Teacher: T03 , Room: B28 , Monday 10:00-11:00
+Course: SS102 , Teacher: T03 , Room: B26 , Tuesday 8:00-9:00
+Course: EL123 , Teacher: T02 , Room: B28 , Tuesday 9:00-10:00
+Course: EL123 , Teacher: T02 , Room: B26 , Tuesday 10:00-11:00
+
+Section: 2025-B
+----------------------------------------
+Course: MT101 , Teacher: T01 , Room: B28 , Monday 11:00-12:00
+Course: MT101 , Teacher: T01 , Room: B26 , Monday 10:00-11:00
+Course: SS102 , Teacher: T03 , Room: B28 , Monday 9:00-10:00
+Course: SS102 , Teacher: T03 , Room: B26 , Tuesday 9:00-10:00
+Course: EE123 , Teacher: T02 , Room: B28 , Tuesday 8:00-9:00
+Course: EE123 , Teacher: T02 , Room: B26 , Tuesday 11:00-12:00
+
+Section: 2024-A
+----------------------------------------
+Course: CS103 , Teacher: T04 , Room: B30 , Monday 8:00-9:00
+Course: CS103 , Teacher: T04 , Room: B28 , Monday 14:00-15:00
+Course: EE129 , Teacher: T05 , Room: B19 , Monday 9:00-10:00
+Course: EE129 , Teacher: T05 , Room: B21 , Tuesday 8:00-9:00
+Course: CS109 , Teacher: T08 , Room: B26 , Tuesday 14:00-15:00
+Course: CS109 , Teacher: T08 , Room: B30 , Tuesday 9:00-10:00
+Course: MT101 , Teacher: T01 , Room: B26 , Monday 10:00-11:00 (REPEATER)
+Course: MT101 , Teacher: T01 , Room: B21 , Wednesday 8:00-9:00 (REPEATER)
+Course: SS102 , Teacher: T03 , Room: B26 , Wednesday 9:00-10:00 (REPEATER)
+Course: EL123 , Teacher: T02 , Room: B26 , Tuesday 10:00-11:00 (REPEATER)
+Course: EL123 , Teacher: T02 , Room: B30 , Wednesday 10:00-11:00 (REPEATER)
+
+Section: 2023-A
+----------------------------------------
+Course: EE111 , Teacher: T08 , Room: B28 , Monday 15:00-16:00
+Course: EE111 , Teacher: T08 , Room: B19 , Monday 8:00-9:00
+Course: MT139 , Teacher: T06 , Room: B21 , Monday 9:00-10:00
+Course: MT139 , Teacher: T06 , Room: B26 , Tuesday 15:00-16:00
+Course: CS189 , Teacher: T07 , Room: B30 , Tuesday 8:00-9:00
+Course: CS189 , Teacher: T07 , Room: B28 , Tuesday 10:00-11:00
+Course: CS103 , Teacher: T04 , Room: B28 , Monday 14:00-15:00 (REPEATER)
+Course: CS103 , Teacher: T04 , Room: B30 , Wednesday 8:00-9:00 (REPEATER)
+Course: EE129 , Teacher: T05 , Room: B28 , Wednesday 9:00-10:00 (REPEATER)
+Course: CS109 , Teacher: T08 , Room: B26 , Tuesday 14:00-15:00 (REPEATER)
+Course: CS109 , Teacher: T08 , Room: B30 , Tuesday 9:00-10:00 (REPEATER)
+
+Section: 2022-A
+----------------------------------------
+Course: MG192 , Teacher: T09 , Room: B19 , Monday 10:00-11:00
+Course: MG192 , Teacher: T09 , Room: B21 , Monday 8:00-9:00
+Course: CS2005 , Teacher: T06 , Room: B26 , Monday 11:00-12:00
+Course: CS2005 , Teacher: T06 , Room: B30 , Tuesday 10:00-11:00
+Course: EE101 , Teacher: T08 , Room: B28 , Tuesday 11:00-12:00
+Course: EE101 , Teacher: T08 , Room: B19 , Tuesday 8:00-9:00
+Course: MT139 , Teacher: T06 , Room: B26 , Tuesday 15:00-16:00 (REPEATER)
+Course: MT139 , Teacher: T06 , Room: B19 , Wednesday 8:00-9:00 (REPEATER)
+Course: CS189 , Teacher: T07 , Room: B21 , Wednesday 9:00-10:00 (REPEATER)
+Course: EE101 , Teacher: T08 , Room: B26 , Wednesday 10:00-11:00 (REPEATER)
+Course: EE111 , Teacher: T08 , Room: B28 , Monday 15:00-16:00 (REPEATER)
+Course: EE111 , Teacher: T08 , Room: B28 , Thursday 8:00-9:00 (REPEATER)
